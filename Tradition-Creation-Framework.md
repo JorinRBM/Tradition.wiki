@@ -1,59 +1,95 @@
-A conceptual framework for the creation of positive, meaningful, and durable traditions.
+# **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-**End Goal:**
-- Robust multigenerational traditions and culture. 
-Facilitates: Positive university perception and satisfaction, high quality graduates. 
-Example: Queen’s Engineering Culture
-Future quote: “I cannot wait to participate in the engineering culture my grandfather always talks about”
-note: Alumni don’t donate to the educational institution, they donate to support the experience they had while at school.
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story).
 
-**Non-functional Requirements:**
-- Event predictability and repetition. 
-Facilitates: event attendance, preparation, and anticipation.
-Example: First Year Primer
-Future quote: “The hardcopy engineering primer was super useful as a student from out of town. Where else would I have learned about all the engineering events?"
+## **End Goal:**
 
-- Events are for engineers, not about engineering. 
-Facilitates: Taking a break from doing actual engineering, practicing soft skills, and contextualizes engineering concepts. 
-Example: Engineer’s Winter Formal. 
-Future Quote: “My mom always talks about how much fun the 4th Year Engineer’s Winter Formal is. She met my dad there!”
+### > Robust multigenerational traditions and culture.
  
-- Events are incentivized. 
-Facilitates: Buy in, volunteering, and industry participation.
-Example: Monthly breakfast seminar with attendance badges or real academic credits.
-Future Quote:  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
+_Facilitates:_ Positive university perception and satisfaction, high quality graduates. 
 
-**Functional Requirements:**
-- Have to get to first years before they get to school.
-Facilitates: Sets expectations, describes events, and prepares them for school
-Solution: First Year Primer
+_Example:_ Queen’s Engineering Culture
 
-- Have to welcome students onto campus and into culture.
-Facilitates: shared group experiences, exposure to campus resources, and connects the years
-Solution: Student run orientation (this is the most important stage and must be inclusive, safe, structured, valuable, paid for by the students, and essentially socially mandatory). 
+_Future quote:_ “I cannot wait to participate in the engineering culture my grandfather always talks about.”
 
-- Have to incorporate the “Engineering” mindset and principles at all events. Ethics, Professionalism, Stewardship, Leadership. 
-Facilitates: A sense of overarching purpose, an identity culture, and improves our graduate professionalism.
-Solution: All events are framed in this context. "We are engineers. And that means something.”
+personal note: I don't think that alumni donate to the educational institution, they donate to support the experience they had while at school.
 
-- Have to have supporters that span the “institutional memory” limit of student volunteers.
-Facilitates: Consistency, efficacy, and clarity.
-Solution: Create structures in the student culture that remember (orientation is organized by 3rd years, who interview and hire 2nd years, who both work together to orient the 1st years), and or involve permanent staff in a guidance and support role.
+## **Non-functional Requirements:**
 
-- Have to have faculty buy in. 
-Facilitates: University resource allocation, community acceptance, and student perception of authenticity and value.
-Solution: Have an Orientation and Culture regulatory body that operates semi-autnomously within sanctioned bounds defined by the Engineering department.
+### > Event predictability and repetition. 
 
-- Have to have formal training requirements for volunteers.
-Facilitates: Safety, regulation compliance, disciplinary action, student experience quality.
-Solution: Require that if students want to volunteer for the awesome positions available, they will need to take resume enhancing training (sensitivity, security, first aid) related to the event.
+_Facilitates:_ Event attendance, preparation, and anticipation.
 
-- Have to understand the value the students get out of the event.
-Facilitates: Designing and improving the events.
-Solution: Describe the intended value, plan event, execute, measure effectiveness, and iterate.
+_Example:_ First Year Primer
 
-- Have to have misbehaviour have a cost.
-Facilitates: Culture adherence, good behaviour at events, impactful discipline.
-Solution: Disciplinary action committee with an enforcable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
+_Future quote:_ “The hardcopy engineering primer was super useful as a student from out of town. Where else would I have learned about all the engineering events?"
 
-This is a likely incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic.
+### > Events are for engineers, not about engineering.
+
+_Facilitates:_ Taking a break from doing actual engineering, practicing soft skills, and contextualizes engineering concepts. 
+
+_Example:_ Engineer’s Winter Formal. 
+
+_Future Quote:_ “My mom always talks about how much fun the 4th Year Engineer’s Winter Formal is. She met my dad there!”
+ 
+### > Events are incentivized. 
+
+_Facilitates:_ Buy in, volunteering, and industry participation.
+
+_Example:_ Monthly breakfast seminar with attendance badges or real academic credits.
+
+_Future Quote:_  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
+
+## **Functional Requirements:**
+
+### > Have to get to first years before they get to school.
+
+_Facilitates:_ Sets expectations, describes events, and prepares them for school
+
+_Solution:_ First Year Primer
+
+
+### > Have to welcome students onto campus and into culture.
+
+_Facilitates:_ Shared group experiences, exposure to campus resources, and connects the years.
+
+_Solution:_ Student run orientation (this is the most important stage and must be inclusive, safe, structured, valuable, paid for by the students, and essentially socially mandatory and desireable). 
+
+### > Have to incorporate the “Engineering” mindset and principles at all events. Ethics, Professionalism, Stewardship, Leadership. 
+
+_Facilitates:_ A sense of overarching purpose, an identity culture, and improves our graduate professionalism.
+
+_Solution:_ All events are framed in this context. "We are engineers. And that means something.”
+
+### > Have to have supporters that span the “institutional memory” limit of student volunteers.
+
+_Facilitates: _Consistency, efficacy, and clarity.
+
+_Solution:_ Create structures in the student culture that remember (orientation is organized by 3rd years, who interview and hire 2nd years, who both work together to orient the 1st years), and or involve permanent staff in a guidance and support role.
+
+### > Have to have faculty member buy in. 
+
+_Facilitates:_ University resource allocation, community acceptance, and student perception of authenticity and value.
+
+_Solution:_ Have an Orientation and Culture regulatory body that operates semi-autonomously within sanctioned 
+bounds defined by the Engineering department.
+
+### > Have to have formal training requirements for volunteers.
+
+_Facilitates:_ Safety, regulation compliance, disciplinary action, student experience quality.
+
+_Solution:_ Require that if students want to volunteer for the awesome positions available, they will need to take resume enhancing training (sensitivity, security, first aid) related to the event.
+
+### > Have to understand the value the students get out of the event.
+
+_Facilitates:_ Designing and improving the events.
+
+_Solution:_ Describe the intended value, plan event, execute, measure effectiveness, and iterate.
+
+### > Have to have misbehaviour have a cost.
+
+_Facilitates:_ Culture adherence, good behaviour at events, impactful discipline.
+
+_Solution:_ Disciplinary action committee with an enforcable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
+
+This is an incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [add issues](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
