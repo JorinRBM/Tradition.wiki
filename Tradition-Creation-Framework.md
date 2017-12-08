@@ -2,7 +2,7 @@
 
 The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages and all categories need work. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
 
-## **End Goal: (Core motivator)**
+## **I: End Goal (Core motivator)**
 
 ### > Robust multigenerational traditions and culture.
  
@@ -14,7 +14,7 @@ _Future quote:_ “I cannot wait to participate in the engineering culture my gr
 
 personal note: I don't think that alumni donate to the educational institution, they donate to support the experience they had while at school.
 
-## **Non-functional Requirements: (Architecture)**
+## **II: Non-functional Requirements (Architecture)**
 
 ### > Event predictability and repetition. 
 
@@ -40,7 +40,7 @@ _Example:_ Monthly breakfast seminar with attendance badges or real academic cre
 
 _Future Quote:_  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
 
-## Functional Requirements: (Inputs, Behaviours, Outputs)
+## **III: Functional Requirements (Inputs, Behaviours, Outputs)**
 
 ### > Have to get to first years before they get to school.
 
@@ -98,7 +98,7 @@ _Facilitates:_ New student involvement, connections across years, students suppo
 
 _Solution:_ Have upper year students invited to, and running all the events for first years. Connect the volunteering with a "Volunteering Passport" that students graduate with that details all their volunteering efforts.
 
-## Events (Actions)
+## **III: Events (Actions)**
 
 Our only actionable move is to run events that foster a positive culture that considers all aspects of our faculty. Great events share characteristics that we can emulate. Here is a list of favorite events, and some of the things that they share in common.
 
@@ -122,7 +122,7 @@ At the Engineering Young Alumni & ESS Advisory Group Meeting we listed our favor
 * Iron Ring
 * Red Night
 
-## Common Characteristics
+## **IV: Common Characteristics**
 
 These are abstracted attributes of the above favorite events and generally of good events. I will use the "Monthly Pancake Breakfast Industry Seminar" as my common example.
 
@@ -191,6 +191,6 @@ _Facilitates:_ Work load, philanthropic role modelling, cross year engagement.
 _Challenges:_ Getting people to start doing volunteering on these events. 
 
 
-## Footnotes
+## **V: Footnotes
 
 This is an incomplete description, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
