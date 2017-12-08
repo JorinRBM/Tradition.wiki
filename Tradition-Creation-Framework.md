@@ -1,6 +1,6 @@
 # **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages and all categories need work. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
 
 ## **End Goal: (Core motivator)**
 
@@ -14,7 +14,7 @@ _Future quote:_ “I cannot wait to participate in the engineering culture my gr
 
 personal note: I don't think that alumni donate to the educational institution, they donate to support the experience they had while at school.
 
-## **Non-functional Requirements: (Who, What, Why, When)**
+## **Non-functional Requirements: (Architecture)**
 
 ### > Event predictability and repetition. 
 
@@ -40,7 +40,7 @@ _Example:_ Monthly breakfast seminar with attendance badges or real academic cre
 
 _Future Quote:_  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
 
-## **Functional Requirements: (How) ** 
+## **Functional Requirements: (Inputs, Behaviours, Outputs) ** 
 
 ### > Have to get to first years before they get to school.
 
