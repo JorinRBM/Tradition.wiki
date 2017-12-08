@@ -1,6 +1,6 @@
 # **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). Offer improvements [**here**](https://github.com/JorinRBM/Tradition/issues) please!
 
 ## **End Goal:**
 
@@ -92,4 +92,4 @@ _Facilitates:_ Culture adherence, good behaviour at events, impactful discipline
 
 _Solution:_ Disciplinary action committee with an enforcable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
 
-This is an incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [add issues](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
+This is an incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
