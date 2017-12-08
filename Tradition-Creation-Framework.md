@@ -124,7 +124,7 @@ At the Engineering Young Alumni & ESS Advisory Group Meeting we listed our favor
 
 ## **IV: Common Characteristics**
 
-These are abstracted attributes of the above favorite events and generally of good events. I will use the "Monthly Pancake Breakfast Industry Seminar" as my common example.
+These are abstracted attributes of the above favorite events and generally of good events. I will use the **"Monthly Pancake Breakfast Industry Seminar"** as my common example.
 
 ### > Food
 
@@ -191,6 +191,6 @@ _Facilitates:_ Work load, philanthropic role modelling, cross year engagement.
 _Challenges:_ Getting people to start doing volunteering on these events. 
 
 
-## **V: Footnotes
+## **V: Footnotes**
 
 This is an incomplete description, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
