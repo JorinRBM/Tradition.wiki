@@ -1,12 +1,12 @@
 # **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). Offer improvements [**here**](https://github.com/JorinRBM/Tradition/issues) please!
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
 
-## **End Goal:**
+## **End Goal: (Core motivator)**
 
 ### > Robust multigenerational traditions and culture.
  
-_Facilitates:_ Positive university perception and satisfaction, high quality graduates. 
+_Facilitates:_ Positive university perception and satisfaction, high quality graduates, amazing memories, and deep relationships. 
 
 _Example:_ Queen’s Engineering Culture
 
@@ -14,13 +14,13 @@ _Future quote:_ “I cannot wait to participate in the engineering culture my gr
 
 personal note: I don't think that alumni donate to the educational institution, they donate to support the experience they had while at school.
 
-## **Non-functional Requirements:**
+## **Non-functional Requirements: (Who, What, Why, When)**
 
 ### > Event predictability and repetition. 
 
 _Facilitates:_ Event attendance, preparation, and anticipation.
 
-_Example:_ First Year Primer
+_Example:_ First Year Primer.
 
 _Future quote:_ “The hardcopy engineering primer was super useful as a student from out of town. Where else would I have learned about all the engineering events?"
 
@@ -40,13 +40,13 @@ _Example:_ Monthly breakfast seminar with attendance badges or real academic cre
 
 _Future Quote:_  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
 
-## **Functional Requirements:**
+## **Functional Requirements: (How) ** 
 
 ### > Have to get to first years before they get to school.
 
-_Facilitates:_ Sets expectations, describes events, and prepares them for school
+_Facilitates:_ Sets expectations, describes events, and prepares them for school.
 
-_Solution:_ First Year Primer
+_Solution:_ First Year Primer.
 
 
 ### > Have to welcome students onto campus and into culture.
@@ -90,6 +90,6 @@ _Solution:_ Describe the intended value, plan event, execute, measure effectiven
 
 _Facilitates:_ Culture adherence, good behaviour at events, impactful discipline.
 
-_Solution:_ Disciplinary action committee with an enforcable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
+_Solution:_ Disciplinary action committee with an enforceable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
 
 This is an incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
