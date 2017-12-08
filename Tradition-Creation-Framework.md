@@ -1,6 +1,6 @@
 # **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story).
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. It is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!
 
 ## **End Goal:**
 
