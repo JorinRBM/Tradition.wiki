@@ -40,7 +40,7 @@ _Example:_ Monthly breakfast seminar with attendance badges or real academic cre
 
 _Future Quote:_  “I’m so glad I went to all the monthly breakfast seminars. Its where I made new friends when mine were on coop, and I actually ended up working for the presenter after graduation.” 
 
-## **Functional Requirements: (Inputs, Behaviours, Outputs) ** 
+## Functional Requirements: (Inputs, Behaviours, Outputs)
 
 ### > Have to get to first years before they get to school.
 
@@ -92,4 +92,105 @@ _Facilitates:_ Culture adherence, good behaviour at events, impactful discipline
 
 _Solution:_ Disciplinary action committee with an enforceable register of offenders, pre-determined disciplinary actions and outcomes, and mandatory one-card display when purchasing non-transferable tickets to all events.
 
-This is an incomplete description of what I experienced at Queen’s, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
+### > Have to span student years.
+
+_Facilitates:_ New student involvement, connections across years, students supporting students, future volunteers.
+
+_Solution:_ Have upper year students invited to, and running all the events for first years. Connect the volunteering with a "Volunteering Passport" that students graduate with that details all their volunteering efforts.
+
+## Events (Actions)
+
+Our only actionable move is to run events that foster a positive culture that considers all aspects of our faculty. Great events share characteristics that we can emulate. Here is a list of favorite events, and some of the things that they share in common.
+
+### Favorite Events
+
+At the Engineering Young Alumni & ESS Advisory Group Meeting we listed our favorite events from the last few months.
+
+* Viatec Awards
+* Fuckups Night
+* Chemistry of Beer
+* Food Crawl
+* Engineering Evening Excursion
+* Conference on Diversity
+* BC Tech Summit
+* Kear BBQ
+* Coop Employer Event
+* International Engineering
+* Volunteer opportunities
+* WEC
+* Talltree
+* Iron Ring
+* Red Night
+
+## Common Characteristics
+
+These are abstracted attributes of the above favorite events and generally of good events. I will use the "Monthly Pancake Breakfast Industry Seminar" as my common example.
+
+### > Food
+
+_Example:_ Pancakes, waffles, cereal.
+
+_Facilitates:_ Socializing, good feelings, gives back to students, connects industry to students. 
+
+_Challenges:_ Dietary needs, volunteering, presenter, cleanup, space.
+
+### > Freedom to choose level of participation
+
+_Example:_ Continental breakfast table as well as pancakes.
+
+_Facilitates:_ Choosing what you are interested in, who you want to talk to, what you want to eat.
+
+_Challenges:_ Have to offer diverse options, and portions of events that are free-form.
+
+### > Inclusive of a diverse group
+
+_Example:_ Women presenters from industry.
+
+_Facilitates:_ A better understanding of peer challenges, inspires students to higher aspirations through role modelling, increases appeal to much larger crowd.
+
+_Challenges:_ Existing cultural norms, handling everyone's preferences, eventual disputes.
+
+### > Focus on a single main concept
+
+_Example:_ The seminar portion of the breakfast.
+
+_Facilitates:_ An increase in value for students, a focus during the event, something for presenters to do. 
+
+_Challenges:_ Being too engineering focused, finding balance between focus and freedom.
+
+### > Human element focused
+
+_Example:_ Eating with each other, having breakfast.
+
+_Facilitates:_ A bond between people beyond professionalism, a draw for further attendance, a motivator to attend, connections that will last for years.
+
+_Challenges:_ Getting people interested initially, conflicts with focus, some engineers are not super social in big groups and prefer privacy.
+
+### > Regularly Occurring
+
+_Example:_ The breakfast occurring every month.
+
+_Facilitates:_ Anticipation, planning around the event, improvements to the events, easy planning and setup and execution.
+
+_Challenges:_ Reserving rooms, work load, finding volunteers, money, timing around exams. 
+
+### > Event information disseminated
+
+_Example:_ Telling first years in the primer about the breakfasts, sending emails, and walking into classes to promote.
+
+_Facilitates:_ Conversations, reminders, and demonstrates interest.
+
+_Challenges:_ Standing out from communication noise, getting people to engage.
+
+### > Volunteers carry majority of load
+
+_Example:_ 4th years doing all the cooking for the 1st years.
+
+_Facilitates:_ Work load, philanthropic role modelling, cross year engagement.
+
+_Challenges:_ Getting people to start doing volunteering on these events. 
+
+
+## Footnotes
+
+This is an incomplete description, and describes my mindset on how we might be successful here at UVic. There are improvements to be made! Please [**add issues**](https://github.com/JorinRBM/Tradition/issues) and we can try to make this framework even better!
