@@ -3,7 +3,7 @@ A breakfast offered to all engineering/comp sci students where they can connect 
 ## > Where: 
 ECS lecture hall or ECS 660. 
 ## > When: 
-(First, Second?) (Mon, Tues, Wed?) morning of each month from 6:00-8am.
+(First and third?) (Mon, Tues, Wed?) morning of each month from 6:00-8am.
 ## > How:
 ### _Speakers:_
 Need a person for every month for the next two semesters.
