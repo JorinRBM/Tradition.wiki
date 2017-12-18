@@ -44,4 +44,6 @@ During event
 - Cooking
 - Cleanup
 
-Name for the event: https://www.chamber101.com/2programs_committee/Breakfast/Needaname.asp
+### Name: 
+https://www.chamber101.com/2programs_committee/Breakfast/Needaname.asp
+Bona-petite Breakfast Benefit
