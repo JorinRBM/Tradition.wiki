@@ -1,4 +1,3 @@
-# Monthly Breakfast Industry Seminar
 ## > What: 
 A breakfast offered to all engineering/comp sci students where they can connect with friends and industry
 ## > Where: 
