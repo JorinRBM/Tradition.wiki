@@ -43,3 +43,5 @@ During event
 - Taking tickets
 - Cooking
 - Cleanup
+
+Name for the event: https://www.chamber101.com/2programs_committee/Breakfast/Needaname.asp
