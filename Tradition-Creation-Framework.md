@@ -1,6 +1,6 @@
 # **A conceptual framework for the creation of positive, meaningful, and durable traditions.** 
 
-The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. At UVic we have a combined Engineering and Computer Science faculty so a major goal is to create events that are inclusive for non-engineering faculties. This requirements document is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages and all categories need work. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
+The following is based on my personal experience and interpretation of the intentions behind some of the culture I experienced at Queen's University. At UVic we have a combined Engineering and Computer Science faculty so a major goal is to create events that are inclusive for non-engineering faculties. So whenever I use the phrase engineers or engineering I mean the combined faculty of Engineering and Computer Science, and possibly also Sciences generally. This framework is phrased in the context of [requirements gathering](https://en.wikipedia.org/wiki/Requirements_analysis) in the spirit of [functional requirements](https://en.wikipedia.org/wiki/Functional_requirement) and [non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement) described through [user story elements](https://en.wikipedia.org/wiki/User_story). This is still in its rough stages and all categories need work. **Offer improvements [here](https://github.com/JorinRBM/Tradition/issues) please!**
 
 ## **I: End Goal (Core motivator)**
 
@@ -24,7 +24,7 @@ _Example:_ First Year Primer.
 
 _Future quote:_ “The hardcopy engineering primer was super useful as a student from out of town. Where else would I have learned about all the engineering events?"
 
-### > Events are for engineers, not about engineering. (includes Computer Science)
+### > Events are for engineers, not about engineering.
 
 _Facilitates:_ Taking a break from doing actual technical work, practicing soft skills, and contextualizes engineering concepts. 
 
