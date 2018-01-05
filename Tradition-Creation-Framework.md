@@ -24,9 +24,9 @@ _Example:_ First Year Primer.
 
 _Future quote:_ “The hardcopy engineering primer was super useful as a student from out of town. Where else would I have learned about all the engineering events?"
 
-### > Events are for engineers, not about engineering.
+### > Events are for engineers, not about engineering. (includes Computer Science)
 
-_Facilitates:_ Taking a break from doing actual engineering, practicing soft skills, and contextualizes engineering concepts. 
+_Facilitates:_ Taking a break from doing actual technical work, practicing soft skills, and contextualizes engineering concepts. 
 
 _Example:_ Engineer’s Winter Formal. 
 
